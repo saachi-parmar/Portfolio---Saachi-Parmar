@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saachi Parmar | Designs</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="sp-logo.jpg" alt="Logo" />
+        <span>Saachi Parmar</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="designs.html">DESIGNS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Designs Gallery -->
+  <section class="design-gallery">
+    <h2>My Designs</h2>
+    <div class="tile-grid">
+      <div class="tile">
+        <img src="designs/design1.jpg" alt="Design 1" />
+        <p class="caption">Design 1</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design2.png" alt="Design 2" />
+        <p class="caption">Design 2</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design3.png" alt="Design 3" />
+        <p class="caption">Design 3</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design4.png" alt="Design 4" />
+        <p class="caption">Design 4</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design5.png" alt="Design 5" />
+        <p class="caption">Design 5</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design6.png" alt="Design 6" />
+        <p class="caption">Design 6</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design7.png" alt="Design 7" />
+        <p class="caption">Design 7</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design8.png" alt="Design 8" />
+        <p class="caption">Design 8</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design9.png" alt="Design 9" />
+        <p class="caption">Design 9</p>
+      </div>
+      <div class="tile">
+        <img src="designs/design10.png" alt="Design 10" />
+        <p class="caption">Design 10</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img" />
+  </div>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const modalImg = document.getElementById("modal-img");
+    const close = document.querySelector(".close");
+
+    document.querySelectorAll('.tile img').forEach(img => {
+      img.addEventListener('click', () => {
+        modal.style.display = "block";
+        modalImg.src = img.src;
+      });
+    });
+
+    close.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => { if (e.target == modal) modal.style.display = "none"; };
+  </script>
+
+</body>
+</html>
